@@ -1,0 +1,6 @@
+name,dept,score,attendance,student_result
+Deva,EE,88.0,95.0,pass
+Sumit,CSE,72.0,88.0,pass
+Rohan,CSE,91.0,,Pass
+Amey,MECH,65.0,90.0,pass
+Kabir,Civil,29,89,fail
